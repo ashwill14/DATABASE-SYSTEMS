@@ -2,6 +2,7 @@
 use my_practice;
 
 
+DROP TABLE IF EXISTS data_types;
 CREATE TABLE data_types(
     id         INT,
     small_num  SMALLINT,

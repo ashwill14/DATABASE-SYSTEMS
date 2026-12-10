@@ -1,3 +1,4 @@
+DROP TABLE IF EXISTS students;
 CREATE TABLE students(
     id       INT,
     name     VARCHAR(100),
